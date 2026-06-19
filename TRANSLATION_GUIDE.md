@@ -47,6 +47,7 @@
 |Acknowledgements|감사의 말|박정환||
 |activation|활성화|조형서||
 |API endpoint|API 엔드포인트|박정환|음차 표기|
+|architecture|아키텍처|박주환|음차 표기|
 |argument|인자|박정환||
 |attention|어텐션|강정민|음차 표기|
 |attribution|속성|정휘수||
